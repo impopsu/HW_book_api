@@ -1,7 +1,52 @@
-# How to run Book API 
-1. pip install flask
-2. pip install flask_cors
-3. install python extension
-4. run server (play button on the upper right) which run on port 5000 (can change the port in the code)
-5. set port visibility from private to public
-6. test at endpoint "/", it will show Hello World
+# โปรแกรมแสดงข้อมูลหนังสือด้วย Tkinter
+
+งานชิ้นนี้เป็น Desktop App ที่พัฒนาด้วย Tkinter โดยเชื่อมต่อกับ Book API เพื่อนำข้อมูลหนังสือมาแสดงในรูปแบบ grid
+
+## ไฟล์ในโปรเจกต์
+
+- `book.py` ใช้สำหรับรัน Book API
+- `my_book_app.py` ใช้สำหรับรันโปรแกรม Desktop App
+- `requirements.txt` ใช้สำหรับติดตั้งไลบรารีที่จำเป็น
+- `book_api_result.png` เป็นภาพหน้าจอผลลัพธ์ของโปรแกรม
+
+## วิธีติดตั้ง
+
+เปิด Terminal แล้วรันคำสั่งนี้
+
+```powershell
+py -m pip install -r requirements.txt
+```
+
+## วิธีรัน API
+
+รันไฟล์ `book.py`
+
+```powershell
+py book.py
+```
+
+เมื่อรันแล้ว API จะทำงานที่ `http://127.0.0.1:5001`
+
+## วิธีรันโปรแกรม Desktop App
+
+เปิดอีกหนึ่ง Terminal แล้วรันคำสั่งนี้
+
+```powershell
+py my_book_app.py
+```
+
+## การทำงานของโปรแกรม
+
+โปรแกรมจะเรียกข้อมูลจาก Book API และนำข้อมูลหนังสือมาแสดงในหน้าต่างโปรแกรมแบบ grid โดยในแต่ละช่องจะแสดงรายละเอียดของหนังสือ เช่น
+
+- รหัสหนังสือ
+- ชื่อหนังสือ
+- ผู้แต่ง
+- ราคา
+- ลิงก์รูปภาพหนังสือ
+
+## ภาพหน้าจอผลลัพธ์
+
+ไฟล์ภาพหน้าจอสำหรับส่งงานอยู่ในไฟล์ `book_api_result.png`
+
+![ภาพหน้าจอผลลัพธ์](book_api_result.png)

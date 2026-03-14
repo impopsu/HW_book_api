@@ -31,7 +31,8 @@ def create_book():
         "id": len(books) + 1,
         "title": data["title"],
         "author": data["author"],
-        "image_url": data["image_url"]
+        "image_url": data["image_url"],
+        "price": data.get("price", 0)
     }
 
     books.append(new_book)
